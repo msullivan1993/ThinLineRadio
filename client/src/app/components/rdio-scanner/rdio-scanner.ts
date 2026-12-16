@@ -308,6 +308,7 @@ export interface RdioScannerConfig {
         health?: boolean;
         transcripts?: boolean;
         alertWebhooks?: boolean;
+        audio?: boolean;
     };
 }
 
